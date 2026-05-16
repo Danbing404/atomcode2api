@@ -1,0 +1,27 @@
+{
+  "name": "atomcode2api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local AtomCode to Claude Code / OpenAI-compatible gateway",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node scripts/check-js.js",
+    "prepublish:check": "node scripts/prepublish-check.js",
+    "smoke:ab": "node scripts/smoke-ab.js",
+    "smoke:c": "node scripts/smoke-c.js",
+    "smoke": "npm run smoke:ab && npm run smoke:c",
+    "ccswitch:provider": "node scripts/print-ccswitch-provider.js",
+    "ccswitch:direct": "node scripts/export-atomcode-direct-ccswitch-provider.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {}
+}

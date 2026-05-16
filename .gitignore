@@ -1,0 +1,16 @@
+node_modules/
+npm-debug.log*
+
+.env
+.env.*
+!.env.example
+
+.atomcode/
+
+coverage/
+dist/
+tmp/
+*.log
+
+.DS_Store
+Thumbs.db
